@@ -1,6 +1,5 @@
-## 🧠 Educational ChatBot (Python + CustomTkinter)
+## ChatBot Educacional 
 
-Educational chatbot built with Python and CustomTkinter, focused on learning GUI concepts, event handling, and clean project structure.
 Chatbot educacional criado com Python e CustomTkinter, focado em aprender conceitos de GUI, gatilhos de evento e uma estrutura limpa.
 
 ## ✨ Funções
