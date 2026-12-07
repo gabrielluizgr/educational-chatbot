@@ -12,6 +12,7 @@ Chatbot educacional criado com Python e CustomTkinter, focado em aprender concei
 - Extensível e fácil de utilizar
 
 ## 🛠 Ferramentas
+
 - Python 3
 - CustomTkinter
 
